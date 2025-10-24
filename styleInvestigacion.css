@@ -1,0 +1,13 @@
+
+.tabla-estilo {
+  border-collapse: collapse;
+  width: 80%;
+  margin-top: 20px;
+  background-color: rgb(23, 8, 65);
+}
+
+.tabla-estilo, .tabla-estilo th, .tabla-estilo td {
+  border: 1px solid #bd1f1f;
+  padding: 10px;
+  text-align: left;
+}
